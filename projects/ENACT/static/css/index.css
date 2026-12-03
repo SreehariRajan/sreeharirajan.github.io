@@ -257,3 +257,10 @@ body,
 .demo-tab:hover { color: var(--ink); border-color: #c5ccd8; }
 .demo-tab.is-active { background: var(--ink); border-color: var(--ink); color: #fff; box-shadow: 0 4px 12px rgba(17, 24, 39, .18); }
 .demo-tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* result videos (under the Results figures) */
+.result-videos { display: grid; gap: 1rem; margin-top: 1rem; }
+.result-videos { margin-bottom: 1.5rem; }
+.result-videos figure { margin: 0; }
+.result-videos video { width: 100%; display: block; border-radius: 14px; background: #0b0f17; }
+.result-videos figcaption { color: var(--ink-soft); font-size: 0.9rem; line-height: 1.5; margin-top: .4rem; text-align: center; }
